@@ -1,0 +1,7 @@
+os
+asyncio
+aiohttp
+qrcode
+logging
+aiogram
+yt-dlp
